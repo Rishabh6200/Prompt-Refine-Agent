@@ -1,21 +1,27 @@
-# Next.js template
+# Prompt Refine Agent
 
-This is a Next.js template with shadcn/ui.
+An AI prompt workspace built with Next.js 16 (App Router), React 19, Tailwind CSS v4, and shadcn/ui. Draft, optimize, categorize, and test AI prompts across different domains and refinement modes.
 
-## Adding components
+## Tech Stack
+- **Framework**: Next.js 16 (App Router), React 19
+- **Styling**: Tailwind CSS v4, shadcn/ui (`base-nova` style on `@base-ui/react`)
+- **Forms & Validation**: `react-hook-form` + `zod`
+- **Database**: PostgreSQL (Neon) with Drizzle ORM
+- **LLM Integration**: Vercel AI SDK with Ollama Cloud
 
-To add components to your app, run the following command:
+## Getting Started
 
-```bash
-npx shadcn@latest add button
-```
+1. Copy `.env.example` to `.env` and fill in required values:
+   ```bash
+   cp .env.example .env
+   ```
 
-This will place the ui components in the `components` directory.
+2. Install dependencies:
+   ```bash
+   pnpm install
+   ```
 
-## Using components
-
-To use the components in your app, import them as follows:
-
-```tsx
-import { Button } from "@/components/ui/button";
-```
+3. Run the development server:
+   ```bash
+   pnpm dev
+   ```
